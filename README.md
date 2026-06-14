@@ -31,7 +31,7 @@ gcc main_server.c modbus.c -o server.exe -lws2_32
 .\server.exe
 ```
 گگ
-**2. Run the Interactive Client::**
+**2. Run the Interactive Client:**
 ```bash
 gcc main_client.c modbus.c -o client.exe -lws2_32
 .\client.exe
